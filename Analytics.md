@@ -1,1 +1,6 @@
-Analytics
+### Week First day and last day
+`SELECT  TIMESTAMPADD(SQL_TSI_DAY,- DAYOFWEEK(MIN(CURRENT_DATE)) + 1, MIN(CURRENT_DATE))`
+`FROM    "Physical Items"`
+
+`SELECT    TIMESTAMPADD(SQL_TSI_DAY, 7-DAYOFWEEK(MAX(CURRENT_DATE)), MAX(CURRENT_DATE))`
+`FROM    "Physical Items"`
