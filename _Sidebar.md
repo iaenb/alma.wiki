@@ -1,1 +1,1 @@
-[[Analytics|Analytics]]
+[[Analytics: Dates|Analytics: Dates]]
